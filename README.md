@@ -7,7 +7,6 @@ I build and maintain web applications from interface to deployment, owning featu
 I find everything I do to be meaningful, which is why I don't waste time on half-baked projects. I care equally about UI/UX and data security — I always want to be the first person convinced to use what I ship.
 
 🌐 Portfolio: [daniel-mapano.dev](https://daniel-mapano.dev)  
-⭐ Favorite deployment: [Resora](https://www.nezer-resora.com/)
 
 #### 💡 Fun Facts
   * Coffee is a must-have everyday need. ☕
